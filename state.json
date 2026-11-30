@@ -1,6 +1,6 @@
 {
   "fail_streak": {
-    "Reddit r/ToolDeals - EGO": 63,
+    "Reddit r/ToolDeals - EGO": 64,
     "Slickdeals - EGO battery": 0,
     "Slickdeals - EGO kit": 0,
     "Slickdeals - EGO power tools": 0
@@ -155,6 +155,11 @@
       "link": "https://slickdeals.net/f/20402433-119-99-ego-power-portable-inverter-400w-power-inverter-generator-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "price": 119.99,
       "title": "$119.99* | EGO POWER+ Portable Inverter 400W Power Inverter Generator + 10% Back w/ Prime Visa Card at Amazon"
+    },
+    "thread-20440443": {
+      "link": "https://slickdeals.net/f/20440443-199-ego-power-16-56v-cordless-string-trimmer-w-4-0ah-battery-charger-10-back-w-prime-visa-card-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "price": 199.0,
+      "title": "$199* | EGO Power+ 16\" 56V Cordless String Trimmer w/ 4.0Ah Battery & Charger + 10% Back w/ Prime Visa Card at Amazon"
     }
   }
 }
