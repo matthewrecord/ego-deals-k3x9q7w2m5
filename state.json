@@ -1,6 +1,6 @@
 {
   "fail_streak": {
-    "Reddit r/ToolDeals - EGO": 67,
+    "Reddit r/ToolDeals - EGO": 68,
     "Slickdeals - EGO battery": 0,
     "Slickdeals - EGO kit": 0,
     "Slickdeals - EGO power tools": 0
@@ -78,6 +78,14 @@
     "thread-20431968": {
       "price": 249.0,
       "ts": "2026-11-29T12:30:56.933641+00:00"
+    },
+    "thread-20466609": {
+      "price": 279.0,
+      "ts": "2026-12-03T19:56:22.101865+00:00"
+    },
+    "thread-20466657": {
+      "price": 549.99,
+      "ts": "2026-12-03T19:56:21.972934+00:00"
     }
   },
   "unmatched": {
