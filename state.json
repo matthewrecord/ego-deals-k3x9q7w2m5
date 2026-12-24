@@ -1,6 +1,6 @@
 {
   "fail_streak": {
-    "Reddit r/ToolDeals - EGO": 126,
+    "Reddit r/ToolDeals - EGO": 127,
     "Slickdeals - EGO battery": 0,
     "Slickdeals - EGO kit": 0,
     "Slickdeals - EGO power tools": 0
@@ -112,6 +112,11 @@
       "link": "https://slickdeals.net/f/20550492-ego-21-single-stage-push-battery-snow-blower-2-4ah-batteries-charger-snt2121-649?utm_source=rss&utm_content=def&utm_medium=RSS2",
       "price": 649.0,
       "title": "EGO 21\" Single-stage Push Battery Snow Blower + (2) 4Ah Batteries + Charger (SNT2121) $649"
+    },
+    "thread-20582799": {
+      "link": "https://slickdeals.net/f/20582799-229-ego-power-16-56v-cordless-string-trimmer-w-4-0ah-battery-charger-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2",
+      "price": 229.0,
+      "title": "$229 | EGO Power+ 16\" 56V Cordless String Trimmer w/ 4.0Ah Battery & Charger at Amazon"
     }
   }
 }
